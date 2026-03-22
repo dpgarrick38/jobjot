@@ -61,3 +61,8 @@ externalPort = 4200
 [[ports]]
 localPort = 5175
 externalPort = 5000
+
+[deployment]
+deploymentTarget = "static"
+build = ["bash", "-c", "cd fieldlog && npm run build"]
+publicDir = "fieldlog/dist"
