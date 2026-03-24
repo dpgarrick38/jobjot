@@ -35,7 +35,7 @@ export default function AuthPage() {
   )
 
   return (
-    <div style={{ padding: 24, maxWidth: 360, margin: '0 auto' }}>
+    <div style={{ padding: 24, width: '100%', maxWidth: 420, margin: '0 auto', boxSizing: 'border-box' }}>
       {/* Logo */}
       <div style={{ textAlign: 'center', marginBottom: 40, marginTop: 40 }}>
         <div style={{ fontFamily: 'var(--mono)', fontSize: 28, fontWeight: 500, letterSpacing: '.1em', color: 'var(--accent)' }}>
