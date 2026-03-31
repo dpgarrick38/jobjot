@@ -67,3 +67,8 @@ externalPort = 5000
 deploymentTarget = "static"
 build = ["sh", "-c", "bash -c \"cd fieldlog && npm run build\""]
 publicDir = "fieldlog/dist"
+
+[userenv]
+
+[userenv.shared]
+GITHUB_PUSH_TOKEN = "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"
