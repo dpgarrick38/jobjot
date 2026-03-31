@@ -39,7 +39,7 @@ export default function AuthPage() {
       {/* Logo */}
       <div style={{ textAlign: 'center', marginBottom: 40, marginTop: 40 }}>
         <div style={{ fontFamily: 'var(--mono)', fontSize: 28, fontWeight: 500, letterSpacing: '.1em', color: 'var(--accent)' }}>
-          PRUVIT
+          JOBJOT
         </div>
         <div style={{ fontSize: 13, color: 'var(--text3)', marginTop: 4 }}>
           Job documentation for the field
