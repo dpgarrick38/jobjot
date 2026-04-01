@@ -71,4 +71,3 @@ publicDir = "fieldlog/dist"
 [userenv]
 
 [userenv.shared]
-GITHUB_PUSH_TOKEN = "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"
